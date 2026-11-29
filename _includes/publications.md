@@ -7,6 +7,26 @@
 
 
 
+<li>
+<div class="pub-row">
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/tpami-26.jpg" width="200px" class="teaser img-fluid z-depth-1" style="">
+            <abbr class="badge">IEEE TPAMI</abbr>
+  </div>
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+      <div class="title"><a href="https://ieeexplore.ieee.org/abstract/document/11814266">A General Optimization-based Instance-specific Framework with Theoretical Convergence for Multi-source Image Fusion via Diffusion Models</a></div>
+      <div class="author">Yi-Ke Zhang#, <strong>Jin-Liang Xiao#</strong>, Zi-Han Cao, Xi-Le Zhao, Liang-Jian Deng*, Gemine Vivone</div>
+      <div class="periodical"><em>IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026.</em>
+      </div>
+    <div class="links">
+      <a href="https://ieeexplore.ieee.org/abstract/document/11814266" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <a href="https://jin-liangxiao.github.io/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
+    </div>
+  </div>
+</div>
+</li>
+
+
 
 <li>
 <div class="pub-row">
