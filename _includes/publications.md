@@ -11,7 +11,7 @@
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/img/tpami-26.jpg" width="200px" class="teaser img-fluid z-depth-1" style="">
-            <abbr class="badge">IEEE TPAMI</abbr>
+            <abbr class="badge">TPAMI</abbr>
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
       <div class="title"><a href="https://ieeexplore.ieee.org/abstract/document/11814266">A General Optimization-based Instance-specific Framework with Theoretical Convergence for Multi-source Image Fusion via Diffusion Models</a></div>
